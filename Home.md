@@ -7,4 +7,6 @@ Welcome to the CS1-Students wiki!
 |---|---|--- |
 |张凯|mkz100|Instructor|
 
-
+| name | username | comments |
+|---|---|--- |
+|陈柱颖|freddie-son|student&rookie|
