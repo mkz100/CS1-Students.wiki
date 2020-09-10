@@ -4,7 +4,7 @@ Welcome to the CS1-Students wiki!
 
 | name | username | comments |
 |---|---|--- |
-|蔡泽华|morrison648|student|
+|黄贵雄|Colin688|student|
 
 
 
