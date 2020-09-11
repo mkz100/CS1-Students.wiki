@@ -10,3 +10,7 @@ Welcome to the CS1-Students wiki!
 | name | username | comments |
 |---|---|--- |
 |陈柱颖|freddie-son|student&rookie|
+
+| name | username | comments |
+|---|---|--- |
+|蔡泽华|morrison648|student|
