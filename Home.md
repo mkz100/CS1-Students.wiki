@@ -18,3 +18,6 @@ Welcome to the CS1-Students wiki!
 | name | username | comments |
 |---|---|--- |
 |姜之莲|1reaper|student|
+| name | username | comments |
+|---|---|--- |
+|黄贵雄|Colin688|student|
